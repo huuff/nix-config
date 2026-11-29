@@ -98,6 +98,8 @@
       # branch would go stale when it changes in another terminal.
       # type/command come from programs.ccstatusline.
       statusLine.refreshInterval = 5;
+      # synced from claude.ai, so it can't be removed locally
+      skillOverrides."anthropic-skills:skill-creator" = "off";
     };
     # command is not a store path so the repo devshell can resolve it
     lspServers.rust-analyzer = {
