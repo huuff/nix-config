@@ -38,7 +38,7 @@
     package = derivations.nono;
     profiles = {
       claude-haf = {
-        extends = "claude-code";
+        extends = "nolabs-ai/claude";
         meta.description = "claude-code pack + ccstatusline, sentry, playwright and cargo access";
         filesystem = {
           read = config.programs.playwright-cli.filesystem.read ++ [
