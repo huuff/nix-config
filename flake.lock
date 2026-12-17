@@ -643,11 +643,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1794645910,
-        "narHash": "sha256-wlLnruuG/76l8e20wiS7eC0sXdxb7HBNObsSrn/I82c=",
+        "lastModified": 1797537975,
+        "narHash": "sha256-QT26arKO2GdkMqzYqUc7Aap57BDy+/4k6IabqLTwjJ0=",
         "owner": "huuff",
         "repo": "good-vibes-only",
-        "rev": "26e9b4045ea9921b216d3a0d1fc45c76a6240c3b",
+        "rev": "64af0e69a7c7db4e76deba6f7f4ec6c9efc70a6c",
         "type": "github"
       },
       "original": {
