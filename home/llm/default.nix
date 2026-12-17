@@ -2,7 +2,6 @@
   config,
   pkgs,
   derivations,
-  good-vibes-only,
   ...
 }:
 {
@@ -11,7 +10,6 @@
   ];
 
   home.packages = [
-    good-vibes-only.packages.${pkgs.stdenv.hostPlatform.system}.sentry-cli
     (pkgs.callPackage ../../pkgs/claude-swap.nix { })
   ];
 
@@ -39,7 +37,7 @@
     profiles = {
       claude-haf = {
         extends = "nolabs-ai/claude";
-        meta.description = "claude-code pack + ccstatusline, sentry, playwright and cargo access";
+        meta.description = "claude-code pack + ccstatusline, playwright and cargo access";
         filesystem = {
           read = config.programs.playwright-cli.filesystem.read ++ [
             "$XDG_CONFIG_HOME/ccstatusline"
@@ -57,7 +55,6 @@
           allow = config.programs.playwright-cli.filesystem.write ++ [
             "$HOME/.od"
             "$HOME/.orca"
-            "$HOME/.sentry"
             # SECURITY: sandbox can read and tamper with all nvim history:
             # yanks, changed lines (incl. secrets), open buffers, file paths.
 
@@ -142,7 +139,6 @@
     };
     skills = {
       playwright-cli.enable = true;
-      sentry-cli.enable = true;
       ai-assisted-code-review.enable = true;
       matt-pocock.enable = true;
     };
