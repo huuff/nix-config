@@ -35,6 +35,8 @@
       fi
     '';
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
+  # makes accents (á, ü...) work in GTK apps like ghostty
+  environment.sessionVariables.GTK_IM_MODULE = "simple";
 
   security.pam.services.hyprlock.enable = true;
   programs.hyprlock.enable = true;
