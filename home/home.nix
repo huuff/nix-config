@@ -97,7 +97,6 @@
     hoppscotch
 
     good-vibes-only.packages.${pkgs.stdenv.hostPlatform.system}.keyloader
-    good-vibes-only.packages.${pkgs.stdenv.hostPlatform.system}.llm-usage
 
   ];
 
