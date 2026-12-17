@@ -36,7 +36,6 @@
       vim-nix
       vim-twig
       vim-helm
-      kotlin-vim
       coc-eslint
       coc-yaml
       coc-html
