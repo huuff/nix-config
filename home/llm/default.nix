@@ -87,6 +87,8 @@
       # top-level effortLevel is ignored for models newer than fable 5.1
       modelSettings.fable.effortLevel = "high";
       outputStyle = "Concise";
+      # absolute tokens, not a percentage
+      autoCompactWindow = 400000;
       skipDangerousModePermissionPrompt = true;
       skipAutoPermissionPrompt = true;
       # flicker-free alt-screen renderer with virtualized scrollback
