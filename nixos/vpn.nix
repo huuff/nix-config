@@ -21,6 +21,10 @@
     resolved.enable = true;
   };
 
+  networking.firewall.interfaces.tailscale0.allowedTCPPorts = [
+    6768 # orca
+  ];
+
   # mullvad's routing table captures tailnet traffic; the 0x6d6f6c65 mark exempts it
   networking.nftables = {
     enable = true;
