@@ -1425,6 +1425,22 @@
         "type": "github"
       }
     },
+    "opendesign-node-nixpkgs_2": {
+      "locked": {
+        "lastModified": 1785090369,
+        "narHash": "sha256-m0pDuRJG7EDo9ri+4Ksu83VsI+PlxNC9lNBfydejce4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "624af665418d3c65d544145b4d34ad696439570e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "624af665418d3c65d544145b4d34ad696439570e",
+        "type": "github"
+      }
+    },
     "opendesign-src": {
       "flake": false,
       "locked": {
@@ -1436,6 +1452,19 @@
       "original": {
         "type": "tarball",
         "url": "https://github.com/nexu-io/open-design/archive/refs/tags/open-design-v0.27.1.tar.gz"
+      }
+    },
+    "opendesign-src_2": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796786480,
+        "narHash": "sha256-uaj2Uejs7+ResvYAu9f6Tn+DNZiWTkUuNzMGXj36Uu0=",
+        "type": "tarball",
+        "url": "https://github.com/nexu-io/open-design/archive/refs/tags/open-design-v0.27.4.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://github.com/nexu-io/open-design/archive/refs/tags/open-design-v0.27.4.tar.gz"
       }
     },
     "paintings": {
@@ -1694,6 +1723,8 @@
         "nixpkgs": "nixpkgs_9",
         "nur": "nur",
         "opencode": "opencode",
+        "opendesign-node-nixpkgs": "opendesign-node-nixpkgs_2",
+        "opendesign-src": "opendesign-src_2",
         "paintings": "paintings",
         "playwright-cli-src": "playwright-cli-src",
         "sops-nix": "sops-nix",

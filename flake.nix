@@ -59,6 +59,14 @@
       flake = false;
     };
 
+    opendesign-src = {
+      url = "tarball+https://github.com/nexu-io/open-design/archive/refs/tags/open-design-v0.27.4.tar.gz";
+      flake = false;
+    };
+
+    # Node 24.19.0 aborts in better-sqlite3's cleanup hooks; this rev has 24.18.0.
+    opendesign-node-nixpkgs.url = "github:NixOS/nixpkgs/624af665418d3c65d544145b4d34ad696439570e";
+
     # HACK: the hyprland lua config only accepts `hl.dsp.*` dispatches, and waybar 0.15.0
     # (the latest release) still sends hyprlang ones, so workspace clicks fail. Master has the fix.
     waybar = {
@@ -92,6 +100,8 @@
       opencode,
       claude-code,
       playwright-cli-src,
+      opendesign-src,
+      opendesign-node-nixpkgs,
       waybar,
       good-vibes-only,
       agent-skills,
@@ -121,6 +131,11 @@
               };
               playwright-cli = pkgs.callPackage ./pkgs/playwright-cli.nix {
                 src = playwright-cli-src;
+              };
+              opendesign = import ./pkgs/opendesign {
+                inherit pkgs;
+                daemonPkgs = opendesign-node-nixpkgs.legacyPackages.${system};
+                source = opendesign-src;
               };
             };
           };
@@ -193,7 +208,7 @@
                     good-vibes-only.homeManagerModules.ccstatusline
                     good-vibes-only.homeManagerModules.orca
                     agent-skills.homeManagerModules.default
-                    good-vibes-only.homeManagerModules.open-design
+                    ./modules/open-design.nix
                   ]
                   ++ lib.attrValues my-home-modules.homeManagerModules
                   # TODO: actually I should get only the main module right? not all

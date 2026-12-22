@@ -120,8 +120,12 @@
 
   services.open-design = {
     enable = true;
+    package = derivations.opendesign.daemon;
     autoStart = true;
-    webFrontend.enable = true;
+    webFrontend = {
+      enable = true;
+      package = derivations.opendesign.web;
+    };
   };
 
   # This value determines the Home Manager release that your
