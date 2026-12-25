@@ -53,6 +53,18 @@ in
                 license = pkgs.lib.licenses.wtfpl;
               };
             })
+            # signed unlisted on AMO, so it's fetched from the GitHub release
+            (buildFirefoxXpiAddon {
+              pname = "vibelock";
+              version = "0.1.0";
+              addonId = "vibelock@vibelock.invalid";
+              url = "https://github.com/huuff/vibelock/releases/download/v0.1.0/c233fabc3b61410e9c9a-0.1.0.xpi";
+              sha256 = "sha256-YrOH1VsEBQ8TfWZ71xMLQ5fiFQPktANjLcQKqykHfT8=";
+              meta = {
+                homepage = "https://github.com/huuff/vibelock";
+                description = "Blocks the websites on your Blocklist";
+              };
+            })
           ];
       };
     };
